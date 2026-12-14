@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IT-Kapazität planen | Zion Tech Group</title>
+<meta name="description" content="Schätzen Sie den Bedarf an virtuellen Maschinen, Speicher und Bandbreite für die nächsten fünf Jahre.">
+<link rel="canonical" href="https://ziontechgroup.com/ai-capacity-planner/de/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/ai-capacity-planner/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/ai-capacity-planner/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/ai-capacity-planner/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/ai-capacity-planner/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/ai-capacity-planner/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/ai-capacity-planner/">
+<link rel="stylesheet" href="/ai-capacity-planner/planner.css">
+<script defer src="/ai-capacity-planner/planner.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header><div class="wrap top"><a class="brand" href="/de/">Zion Tech Group</a>
+<nav aria-label="Netzwerkverzeichnis"><a href="/zion-app-network/projects-de.html#p-ai-capacity-planner">Die passende App für Ihre Aufgabe</a>
+<a href="/de/discovery/#dq">Kostenloses Discovery</a></nav></div>
+<nav class="wrap languages" aria-label="Sprache"><a href="/ai-capacity-planner/" lang="en" hreflang="en">English</a><a href="/ai-capacity-planner/pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/ai-capacity-planner/es/" lang="es" hreflang="es">Español</a><a href="/ai-capacity-planner/fr/" lang="fr" hreflang="fr">Français</a><a href="/ai-capacity-planner/de/" lang="de" hreflang="de" aria-current="page">Deutsch</a></nav></header>
+<main id="main" class="wrap" tabindex="-1">
+<p class="eyebrow">IT-Planung</p><h1>IT-Kapazität planen</h1><p class="lead">Schätzen Sie den Bedarf an virtuellen Maschinen, Speicher und Bandbreite für die nächsten fünf Jahre.</p>
+<div class="desk">
+<form hidden novalidate data-tool="capacity" data-text="{&quot;messages&quot;: [&quot;Vergleichen Sie die letzte Zeile mit den Kapazitätsgrenzen und Lieferzeiten. Die Tabelle zeigt den Bedarf, keine gemessene Auslastung.&quot;], &quot;label&quot;: &quot;Prognostizierter Bedarf&quot;, &quot;error&quot;: &quot;Prüfen Sie das markierte Feld und die angegebenen Grenzen.&quot;, &quot;points&quot;: &quot;Punkte&quot;, &quot;columns&quot;: [&quot;Jahr&quot;, &quot;VMs&quot;, &quot;TB&quot;, &quot;Gbit/s&quot;]}">
+<div class="inputs"><label><span>Virtuelle Maschinen</span><input id="v0" type="number" required step="1" min="1" max="1000000" value="50" inputmode="numeric"><small>1 – 1000000</small></label>
+<label><span>Speicher (TB)</span><input id="v1" type="number" required step="1" min="1" max="1000000" value="20" inputmode="numeric"><small>1 – 1000000</small></label>
+<label><span>Bandbreite (Gbit/s)</span><input id="v2" type="number" required step="1" min="1" max="1000000" value="10" inputmode="numeric"><small>1 – 1000000</small></label>
+<label><span>Jährliches Wachstum (%)</span><input id="v3" type="number" required step="any" min="0" max="100" value="25" inputmode="decimal"><small>0 – 100</small></label>
+<label><span>Jahre</span><input id="v4" type="number" required step="1" min="1" max="5" value="3" inputmode="numeric"><small>1 – 5</small></label></div>
+<div class="actions"><button type="submit">Berechnen</button>
+<button id="demo" type="button">Beispiel laden</button>
+<button type="reset">Zurücksetzen</button></div>
+<p class="error" role="alert"></p>
+<section id="result" tabindex="-1" aria-label="Ergebnis" aria-live="polite" aria-atomic="true"></section>
+<small>Die Angaben bleiben in diesem Tab. Das Beispiel verwendet fiktive Daten.</small></form>
+<noscript>Aktivieren Sie JavaScript zur Berechnung. Das Beispiel unten bleibt lesbar.</noscript>
+<aside id="task-example"><h2>Praxisbeispiel</h2><p>Bei 50 virtuellen Maschinen, 20 TB, 10 Gbit/s und 25 % Wachstum ergibt sich für Jahr drei ein Bedarf von rund 98 Maschinen, 44 TB und 17 Gbit/s.</p>
+<h2>Berechnung</h2><p>Die Wachstumsrate gilt jährlich für virtuelle Maschinen. Für Speicher gilt das 1,2-Fache und für Bandbreite das 0,8-Fache der Rate. Jedes Jahr baut auf dem Vorjahr auf. Angezeigt werden ganze Einheiten. Jahr null steht für heute.</p></aside></div>
+<section class="more"><h2>Passende Werkzeuge</h2><nav><a href="/ai-infrastructure-monitor/de/">CPU-Spitzen prüfen <span aria-hidden="true">→</span></a><a href="/sla-forecast-guardian/de/">Ticketfrist prüfen <span aria-hidden="true">→</span></a><a href="/managed-it-health-check/de/">IT-Support prüfen <span aria-hidden="true">→</span></a><a href="/website-carbon-estimator/de/">Emissionen pro Seite schätzen <span aria-hidden="true">→</span></a><a href="/zion-context-window-planner/de/">Kontextfenster planen <span aria-hidden="true">→</span></a></nav></section>
+</main>
+<footer class="wrap"><a href="/zion-app-network/projects-de.html#p-ai-capacity-planner">Die passende App für Ihre Aufgabe</a>
+<a href="https://github.com/Zion-support/ai-capacity-planner" hreflang="en">Quellcode ansehen</a></footer>
+</body></html>
