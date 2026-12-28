@@ -1,32 +1,22 @@
-# 📈 AI Capacity Planner
+# AI Capacity Planner — local demand projection
 
-Capacity forecasting & cost control — part of the **Zion Tech Group AI App Network** (320+ free flagship apps).
+A fictional browser-local five-year projection of VM count, storage TB and bandwidth Gbit/s. The entered annual growth rate is compounded from the original values for VMs, multiplied by 1.2 for storage and 0.8 for bandwidth. Values are rounded to nearest whole units for display only; year zero is today. It does not ingest telemetry, estimate confidence intervals, optimize commitments, export FinOps data, calculate utilization or authorize purchases. Use unrounded demand, real capacity limits, headroom, and procurement increments independently.
 
-- 🌐 Live app: https://ziontechgroup.com/ai-capacity-planner/
-- 🧭 Free Discovery (online & free, instant results emailed to you): https://ziontechgroup.com/discovery/
-- 🗂️ Network hub: https://github.com/Zion-support/zion-network · Showcase: https://ziontechgroup.com/apps/network.html
+## Native calculators and separate illustrative cloud cost estimates
 
-## What it does
-Forecasts CPU/memory/storage growth from [AI Infrastructure Monitor](https://github.com/Zion-support/ai-infrastructure-monitor) telemetry; simulates scaling scenarios; right-sizes cloud commitments (RI/Savings Plans); plans cluster headroom with [AI Cluster Manager](https://github.com/Zion-support/ai-cluster-manager).
+- English: https://ziontechgroup.com/ai-capacity-planner/ · https://ziontechgroup.com/cloud-cost-estimator/#estimator-title
+- Português: https://ziontechgroup.com/ai-capacity-planner/pt/ · https://ziontechgroup.com/cloud-cost-estimator/index-pt-br.html#estimator-title
+- Español: https://ziontechgroup.com/ai-capacity-planner/es/ · https://ziontechgroup.com/cloud-cost-estimator/index-es.html#estimator-title
+- Français: https://ziontechgroup.com/ai-capacity-planner/fr/ · https://ziontechgroup.com/cloud-cost-estimator/index-fr.html#estimator-title
+- Deutsch: https://ziontechgroup.com/ai-capacity-planner/de/ · https://ziontechgroup.com/cloud-cost-estimator/index-de.html#estimator-title
 
-## Key features
-- Growth forecasting with confidence intervals per resource pool
-- What-if scenario simulator (scale, migrate, consolidate)
-- Commitment optimizer with savings estimates and FinOps exports
+Cost estimation has independent vCPU/RAM/hours/region inputs; VM count is not vCPU count. No values are transferred.
 
-## ITOps AI suite (Batch 72)
-| App | Focus |
-|---|---|
-| [AI Infrastructure Monitor](https://github.com/Zion-support/ai-infrastructure-monitor) | Anomaly detection for infra |
-| **AI Capacity Planner** (this repo) | Capacity forecasting |
-| [AI Cluster Manager](https://github.com/Zion-support/ai-cluster-manager) | Kubernetes/VM fleet ops |
-| [AI Backup Integrity](https://github.com/Zion-support/ai-backup-integrity) | Backup verification |
+## Offline regression
 
-## Adjacent suites
-- **Energy & Facilities AI:** [Energy Consumption Forecaster](https://github.com/Zion-support/energy-consumption-forecaster) · [Solar ROI Optimizer](https://github.com/Zion-support/solar-roi-optimizer) · [Grid Demand Balancer](https://github.com/Zion-support/grid-demand-balancer) · [Building Efficiency Auditor](https://github.com/Zion-support/building-efficiency-auditor)
-- **HR & Workforce AI:** [Shift Scheduler AI](https://github.com/Zion-support/shift-scheduler-ai) · [Recruiting Screening AI](https://github.com/Zion-support/recruiting-screening-ai) · [Employee Sentiment Pulse](https://github.com/Zion-support/employee-sentiment-pulse) · [HR Onboarding Copilot](https://github.com/Zion-support/hr-onboarding-copilot)
+`node --test tests/capacity-contract.cjs`
 
----
-- 🏠 https://ziontechgroup.com · 💰 Plans: https://ziontechgroup.com/en/plans/ · 💼 commercial@ziontechgroup.com
+Local fixture QA, not independent review or production sizing.
 
-© 2026 Zion Tech Group — MIT
+- Zion Tech Group: https://ziontechgroup.com/ · Free Discovery: https://ziontechgroup.com/discovery/
+- Source: https://github.com/Zion-support/ai-capacity-planner
